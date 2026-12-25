@@ -72,7 +72,7 @@ Voici un aperçu de mes projets et de leurs objectifs. Certains sont déjà bien
 |---|---|
 | [NoxoGraphics](https://github.com/Noxo123/NoxoGraphics) | Espace de création graphique et ressources visuelles. |
 | [YouTube](https://github.com/Noxo123/Youtube) · [YouTubePlaylist](https://github.com/Noxo123/YoutubePlaylist) | Projets et outils autour de YouTube et des playlists. |
-| [AQTD](https://github.com/Noxo123/AQTD.github.io) | Projet de site web publié via GitHub Pages. |
+| [AQTD](https://github.com/Noxo123/AQTD.github.io) | Projet de site web publié via GitHub Pages. |\n| [Chat](https://github.com/Noxo123/chat) | Projet d'application de discussion. |\n| [Camping-car API](https://github.com/Noxo123/Camping-car-API) | API liée à un projet autour du camping-car. |\n| [Tablette Home Assistant](https://github.com/Noxo123/tablette-homeassistant) | Interface tablette pour piloter Home Assistant. |\n| [CAT Site Web](https://github.com/Noxo123/CAT-site-web) | Site web lié à l'univers CAT / roleplay. |\n| [Lunighe](https://github.com/Noxo123/lunighe) | Dépôt de projet et d'expérimentation. |
 | [Moto](https://github.com/Noxo123/Moto) · [Moto VOC](https://github.com/Noxo123/moto-voc) | Projets et expérimentations autour de l'univers moto. |
 | [Pronote](https://github.com/Noxo123/Pronote) | Dépôt d'expérimentation autour de Pronote. |
 | [SMPevent](https://github.com/Noxo123/SMPevent) | Projet d'événements pour serveur Minecraft. |
